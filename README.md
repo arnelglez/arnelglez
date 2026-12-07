@@ -21,7 +21,7 @@
 | **Experience** | **15+ years** — webmaster → Linux/Docker ops → full-stack (web, mobile, SaaS) |
 | **Now** | **SDE II @ NTSprint** — live SaaS (7 Seconds) + **Glo Tanning** on **App Store** & **Google Play** |
 | **Proof** | Public URLs + **own products** (Vendix POS, Biz Control) |
-| **Location** | Cabaiguán, Cuba · **Remote** · Spanish (native) · English (B1) |
+| **Location** | Cabaiguán, Cuba · **Remote** · Spanish (native) · English (B2) |
 
 ---
 
@@ -81,6 +81,45 @@ One **Flutter** client for **web**, **Windows**, and **mobile** (Bloc / Riverpod
 | 🏷️ | **[Biz Control](#biz-control)** | Own product · chain back office (in promotion) | React · Django · PostgreSQL |
 
 🟢 = live URL · 🏷️ = own product (code private)
+
+---
+
+## Certifications
+
+[![Claude Academy](https://img.shields.io/badge/Claude_Academy-8_courses-D4A574?style=for-the-badge&logo=anthropic&logoColor=1a1a1a)](https://anthropic.skilljar.com/)
+[![OpenAI Academy](https://img.shields.io/badge/OpenAI_Academy-AI_Foundations-412991?style=for-the-badge&logo=openai&logoColor=white)](https://academy.openai.com/)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-GenAI_and_LLMs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.cloudskillsboost.google/)
+
+<p align="center">
+  <img src="./assets/certifications/deploying-claude-enterprise-with-confidence.png" width="150" alt="Claude Academy — Deploying Claude Enterprise with Confidence" />
+  <img src="./assets/certifications/claude-code-in-action.png" width="150" alt="Claude Academy — Claude Code in Action" />
+  <img src="./assets/certifications/claude-code-101.png" width="150" alt="Claude Academy — Claude Code 101" />
+  <img src="./assets/certifications/introduction-to-model-context-protocol.png" width="150" alt="Claude Academy — Introduction to Model Context Protocol" />
+  <img src="./assets/certifications/claude-101.png" width="150" alt="Claude Academy — Claude 101" />
+  <img src="./assets/certifications/ai-fluency-framework-foundations.png" width="150" alt="Claude Academy — AI Fluency Framework: Foundations" />
+  <img src="./assets/certifications/ai-capabilities-and-limitations.png" width="150" alt="Claude Academy — AI Capabilities and Limitations" />
+  <img src="./assets/certifications/openai-ai-foundations.png" width="150" alt="OpenAI Academy — AI Foundations" />
+  <img src="./assets/certifications/google-intro-genai.png" width="150" alt="Google Cloud — Introduction to Generative AI" />
+  <img src="./assets/certifications/google-intro-llms.png" width="150" alt="Google Cloud — Introduction to Large Language Models" />
+</p>
+
+<details>
+<summary><strong>Certification list</strong></summary>
+
+| Provider | Course |
+| :-- | :-- |
+| **Claude Academy** | Deploying Claude Enterprise with Confidence |
+| **Claude Academy** | Claude Code in Action |
+| **Claude Academy** | Claude Code 101 |
+| **Claude Academy** | Introduction to Model Context Protocol |
+| **Claude Academy** | Claude 101 |
+| **Claude Academy** | AI Fluency Framework: Foundations |
+| **Claude Academy** | AI Capabilities and Limitations |
+| **OpenAI Academy** | AI Foundations |
+| **Google Cloud** | Introduction to Generative AI |
+| **Google Cloud** | Introduction to Large Language Models |
+
+</details>
 
 ---
 
