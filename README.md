@@ -5,6 +5,7 @@
 **Senior full-stack engineer** · Remote · SaaS · Web & mobile in production
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnelglez/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-arnelglez.is--a.dev-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arnelglez.is-a.dev/)
 [![Email](https://img.shields.io/badge/Email-arnel.glez%40gmail.com-C0392B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnel.glez@gmail.com)
 [![Live product](https://img.shields.io/badge/Live-7secondsdating.com-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://7secondsdating.com)
 [![App Store](https://img.shields.io/badge/App_Store-Glo_Tanning-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/glo-tanning-app/id6763077961)
@@ -86,35 +87,47 @@ One **Flutter** client for **web**, **Windows**, and **mobile** (Bloc / Riverpod
 
 ## Certifications
 
-[![Claude Academy](https://img.shields.io/badge/Claude_Academy-8_courses-D4A574?style=for-the-badge&logo=anthropic&logoColor=1a1a1a)](https://anthropic.skilljar.com/)
+[![Claude Academy](https://img.shields.io/badge/Claude_Academy-13_courses-D4A574?style=for-the-badge&logo=anthropic&logoColor=1a1a1a)](https://anthropic.skilljar.com/)
 [![OpenAI Academy](https://img.shields.io/badge/OpenAI_Academy-AI_Foundations-412991?style=for-the-badge&logo=openai&logoColor=white)](https://academy.openai.com/)
 [![Google Cloud](https://img.shields.io/badge/Google_Cloud-GenAI_and_LLMs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.cloudskillsboost.google/)
 
 <p align="center">
-  <img src="./assets/certifications/deploying-claude-enterprise-with-confidence.png" width="150" alt="Claude Academy — Deploying Claude Enterprise with Confidence" />
-  <img src="./assets/certifications/claude-code-in-action.png" width="150" alt="Claude Academy — Claude Code in Action" />
-  <img src="./assets/certifications/claude-code-101.png" width="150" alt="Claude Academy — Claude Code 101" />
-  <img src="./assets/certifications/introduction-to-model-context-protocol.png" width="150" alt="Claude Academy — Introduction to Model Context Protocol" />
-  <img src="./assets/certifications/claude-101.png" width="150" alt="Claude Academy — Claude 101" />
-  <img src="./assets/certifications/ai-fluency-framework-foundations.png" width="150" alt="Claude Academy — AI Fluency Framework: Foundations" />
-  <img src="./assets/certifications/ai-capabilities-and-limitations.png" width="150" alt="Claude Academy — AI Capabilities and Limitations" />
-  <img src="./assets/certifications/openai-ai-foundations.png" width="150" alt="OpenAI Academy — AI Foundations" />
-  <img src="./assets/certifications/google-intro-genai.png" width="150" alt="Google Cloud — Introduction to Generative AI" />
-  <img src="./assets/certifications/google-intro-llms.png" width="150" alt="Google Cloud — Introduction to Large Language Models" />
+  <img src="./assets/certifications/ai-capabilities-and-limitations.png" width="130" alt="Claude Academy — AI Capabilities and Limitations" />
+  <img src="./assets/certifications/ai-fluency-framework-foundations.png" width="130" alt="Claude Academy — AI Fluency Framework: Foundations" />
+  <img src="./assets/certifications/building-effective-human-agent-teams.png" width="130" alt="Claude Academy — Building Effective Human-Agent Teams" />
+  <img src="./assets/certifications/building-with-the-claude-api.png" width="130" alt="Claude Academy — Building with the Claude API" />
+  <img src="./assets/certifications/claude-101.png" width="130" alt="Claude Academy — Claude 101" />
+  <img src="./assets/certifications/claude-code-101.png" width="130" alt="Claude Academy — Claude Code 101" />
+  <img src="./assets/certifications/claude-code-in-action.png" width="130" alt="Claude Academy — Claude Code in Action" />
+  <img src="./assets/certifications/deploying-claude-enterprise-with-confidence.png" width="130" alt="Claude Academy — Deploying Claude Enterprise with Confidence" />
+  <img src="./assets/certifications/introduction-to-claude-cowork.png" width="130" alt="Claude Academy — Introduction to Claude Cowork" />
+  <img src="./assets/certifications/introduction-to-evals.png" width="130" alt="Claude Academy — Introduction to Evals" />
+  <img src="./assets/certifications/introduction-to-model-context-protocol.png" width="130" alt="Claude Academy — Introduction to Model Context Protocol" />
+  <img src="./assets/certifications/model-context-protocol-advanced-topics.png" width="130" alt="Claude Academy — Model Context Protocol: Advanced Topics" />
+  <img src="./assets/certifications/tool-use-with-the-messages-api.png" width="130" alt="Claude Academy — Tool Use with the Messages API" />
+  <img src="./assets/certifications/openai-ai-foundations.png" width="130" alt="OpenAI Academy — AI Foundations" />
+  <img src="./assets/certifications/google-intro-genai.png" width="130" alt="Google Cloud — Introduction to Generative AI" />
+  <img src="./assets/certifications/google-intro-llms.png" width="130" alt="Google Cloud — Introduction to Large Language Models" />
 </p>
 
 <details>
-<summary><strong>Certification list</strong></summary>
+<summary><strong>Certification list</strong> (aligned with CV)</summary>
 
 | Provider | Course |
 | :-- | :-- |
-| **Claude Academy** | Deploying Claude Enterprise with Confidence |
-| **Claude Academy** | Claude Code in Action |
-| **Claude Academy** | Claude Code 101 |
-| **Claude Academy** | Introduction to Model Context Protocol |
-| **Claude Academy** | Claude 101 |
-| **Claude Academy** | AI Fluency Framework: Foundations |
 | **Claude Academy** | AI Capabilities and Limitations |
+| **Claude Academy** | AI Fluency Framework: Foundations |
+| **Claude Academy** | Building Effective Human-Agent Teams |
+| **Claude Academy** | Building with the Claude API |
+| **Claude Academy** | Claude 101 |
+| **Claude Academy** | Claude Code 101 |
+| **Claude Academy** | Claude Code in Action |
+| **Claude Academy** | Deploying Claude Enterprise with Confidence |
+| **Claude Academy** | Introduction to Claude Cowork |
+| **Claude Academy** | Introduction to Evals |
+| **Claude Academy** | Introduction to Model Context Protocol |
+| **Claude Academy** | Model Context Protocol: Advanced Topics |
+| **Claude Academy** | Tool Use with the Messages API |
 | **OpenAI Academy** | AI Foundations |
 | **Google Cloud** | Introduction to Generative AI |
 | **Google Cloud** | Introduction to Large Language Models |
@@ -185,7 +198,7 @@ Linux · Docker · GitHub Copilot · Cursor · Claude
 
 ### Open to remote roles · Full-stack · SaaS · Web & mobile
 
-**[LinkedIn](https://www.linkedin.com/in/arnelglez/)** · **[arnel.glez@gmail.com](mailto:arnel.glez@gmail.com)** · **+53 545 79981**
+**[Portfolio](https://arnelglez.is-a.dev/)** · **[LinkedIn](https://www.linkedin.com/in/arnelglez/)** · **[arnel.glez@gmail.com](mailto:arnel.glez@gmail.com)** · **+53 545 79981**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=C0392B&height=80&section=footer&fontSize=14&fontColor=ffffff&animation=fadeIn" alt="Footer"/>
 
