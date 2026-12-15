@@ -89,7 +89,8 @@ One **Flutter** client for **web**, **Windows**, and **mobile** (Bloc / Riverpod
 
 [![Claude Academy](https://img.shields.io/badge/Claude_Academy-13_courses-D4A574?style=for-the-badge&logo=anthropic&logoColor=1a1a1a)](https://anthropic.skilljar.com/)
 [![OpenAI Academy](https://img.shields.io/badge/OpenAI_Academy-AI_Foundations-412991?style=for-the-badge&logo=openai&logoColor=white)](https://academy.openai.com/)
-[![Google Cloud](https://img.shields.io/badge/Google_Cloud-GenAI_and_LLMs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.cloudskillsboost.google/)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-GenAI_LLM_Flutter-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.cloudskillsboost.google/)
+[![Flutter Development](https://img.shields.io/badge/Google_Skills-Flutter_Development-02569B?style=for-the-badge&logo=flutter&logoColor=white)](./assets/certifications/flutter-development.pdf)
 
 <p align="center">
   <img src="./assets/certifications/ai-capabilities-and-limitations.png" width="130" alt="Claude Academy — AI Capabilities and Limitations" />
@@ -108,6 +109,9 @@ One **Flutter** client for **web**, **Windows**, and **mobile** (Bloc / Riverpod
   <img src="./assets/certifications/openai-ai-foundations.png" width="130" alt="OpenAI Academy — AI Foundations" />
   <img src="./assets/certifications/google-intro-genai.png" width="130" alt="Google Cloud — Introduction to Generative AI" />
   <img src="./assets/certifications/google-intro-llms.png" width="130" alt="Google Cloud — Introduction to Large Language Models" />
+  <a href="./assets/certifications/flutter-development.pdf" title="Google Skills — Flutter Development (skill badge PDF)">
+    <img src="https://img.shields.io/badge/Google_Skills-Flutter_Development-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Google Skills — Flutter Development" />
+  </a>
 </p>
 
 <details>
@@ -131,6 +135,7 @@ One **Flutter** client for **web**, **Windows**, and **mobile** (Bloc / Riverpod
 | **OpenAI Academy** | AI Foundations |
 | **Google Cloud** | Introduction to Generative AI |
 | **Google Cloud** | Introduction to Large Language Models |
+| **Google Cloud** | Flutter Development (skill badge) |
 
 </details>
 
